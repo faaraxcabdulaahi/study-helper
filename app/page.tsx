@@ -1,7 +1,12 @@
-import React from "react";
+import HeroSection from '@/components/web/heroSection'
+import React from 'react'
 
 const Home = () => {
-  return <div>Home Page</div>;
-};
+  return (
+    <div>
+      <HeroSection/>
+    </div>
+  )
+}
 
-export default Home;
+export default Home
